@@ -243,7 +243,7 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "灵梦",
+	name: "laimu",
 	bio: "记录技术、学习与生活",
 	links: [
 		{
