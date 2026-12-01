@@ -1,50 +1,29 @@
-# About This Site
+# 关于laimu的小站
 
-This website is built with the **Astro** framework using the [Mizuki](https://github.com/matsuzaka-yuki/mizuki) theme.
+欢迎来到 **laimu的小站** —— 一个用来记录学习与生活的地方。
 
-::github{repo="matsuzaka-yuki/Mizuki"}
+## 这里写什么
 
-## 🌟 Theme Features
+- **技术笔记**：电路、半导体、深度学习、算法与工程实践
+- **文学创作**：偶尔写点随笔和瞎想
+- 其他想记下来的东西
 
-### 🎨 Design & User Experience
-- **Modern & Elegant Design** - Clean, minimalist interface with beautiful typography
-- **Fully Responsive** - Optimized for all devices from mobile to desktop
-- **Dark/Light Mode** - Automatic theme switching with smooth transitions
-- **Beautiful Typography** - Enhanced readability with JetBrains Mono font
-- **Smooth Animations** - Fluid page transitions and interactive elements
+## 关于我
 
-### 🔍 Content & Search
-- **Advanced Search** - Powered by [Pagefind](https://pagefind.app/) for fast, accurate results
-- **Enhanced Markdown** - Extended syntax with code highlighting and math support
-- **Interactive Table of Contents** - Auto-scroll navigation for long articles
-- **RSS Feed Generation** - Stay updated with automatic feed generation
-- **Reading Time Estimation** - Know how long articles take to read
-- **Post Categorization** - Organize content with tags and categories
+一个还在学习路上的人，喜欢把事情弄明白，也喜欢把弄明白的东西写下来。
 
+## 本站技术栈
 
+本站使用 [Astro](https://astro.build) 构建，是一个纯静态网站，部署在 Vercel 上，并通过 Cloudflare 提供访问加速。
 
-### 📱 Special Pages
-- **Anime Tracking Page** - Track your anime watching progress with ratings
-- **Friends Links Page** - Showcase friend websites with beautiful cards
-- **Diary/Moments Page** - Share life moments like social media posts
-- **Archive Page** - Organized timeline view of all posts
-- **About Page** - Customizable personal introduction (this page!)
+- **技术栈**：Astro + TypeScript + Tailwind CSS
+- **部署**：GitHub → Vercel 自动构建
+- **CDN**：Cloudflare
 
-### 🛠 Technical Features
-- **Enhanced Code Blocks** - Powered by [Expressive Code](https://expressive-code.com/)
-- **Math Support** - LaTeX rendering with KaTeX for mathematical expressions
-- **Image Optimization** - PhotoSwipe gallery with lazy loading
-- **SEO Optimized** - Built-in sitemap and meta tags for better search visibility
-- **Performance Optimized** - Fast loading with caching and optimization
-- **Comment System Ready** - Integration support for Twikoo comments
+## 联系我
 
-### 🎯 Advanced Markdown Features
-- **Callouts & Admonitions** - Beautiful info boxes with `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]`
-- **Mathematical Equations** - Write LaTeX math with `$inline$` and `$$block$$` syntax
-- **GitHub Cards** - Embed repository cards with `::github{repo="user/repo"}`
-- **Syntax Highlighting** - Advanced code highlighting with line numbers
-- **Copy Code Buttons** - Easy code copying functionality
+- GitHub：[bokilaimu](https://github.com/bokilaimu)
 
 ---
 
-*Built with ❤️ using Astro and inspired by modern web design principles.*
+*感谢你的来访，希望这里的内容对你有用。*
